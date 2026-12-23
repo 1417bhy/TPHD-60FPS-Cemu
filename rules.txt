@@ -1,0 +1,6 @@
+[Definition]
+titleIds = 000500001019C800,000500001019E600,0005000E1019C800
+name = 60 FPS (Experimental)
+path = "The Legend of Zelda: Twilight Princess HD/Mods/60 FPS (Experimental)"
+description = 60 FPS gameplay with 30 Hz logic and character, equipment, and riding-model interpolation. Scripted events, transitions, and nocked arrows use native 30 FPS. Requires module checksum 0x1A03E108.
+version = 4
